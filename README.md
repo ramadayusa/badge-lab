@@ -1,1 +1,3 @@
 # badge-lab
+
+catatan pertama
